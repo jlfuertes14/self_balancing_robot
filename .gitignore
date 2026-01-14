@@ -1,0 +1,13 @@
+# Arduino / ESP32
+.pio/
+.vscode/
+build/
+output/
+*.bin
+*.elf
+*.hex
+*.map
+
+# OS
+.DS_Store
+Thumbs.db
